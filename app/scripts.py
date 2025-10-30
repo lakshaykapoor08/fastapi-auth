@@ -2,6 +2,8 @@
 Command-line scripts for the FastAPI application
 """
 
+import utils.transport
+import utils.session
 import uvicorn
 from app.config import get_settings
 
